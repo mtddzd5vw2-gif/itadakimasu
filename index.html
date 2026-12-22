@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>いただきますダンジョン</title>
-<meta name="description" content="倒して、料理して、食べて、強くなる。倒した魔物を料理して食べる、iPhone向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。">
+<meta name="description" content="倒して、料理して、食べて、強くなる。倒した魔物を料理して食べる、iPhone・iPad向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。">
 <meta name="theme-color" content="#2b1a12">
 <meta property="og:type" content="website">
 <meta property="og:title" content="いただきますダンジョン">
-<meta property="og:description" content="倒して、料理して、食べて、強くなる。iPhone向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。">
+<meta property="og:description" content="倒して、料理して、食べて、強くなる。iPhone・iPad向けのほのぼのローグライト。広告なし・アプリ内課金なし・オフライン。">
 <meta property="og:image" content="https://mtddzd5vw2-gif.github.io/itadakimasu/img/og.jpg">
 <meta property="og:url" content="https://mtddzd5vw2-gif.github.io/itadakimasu/">
 <meta name="twitter:card" content="summary_large_image">
@@ -26,6 +26,11 @@
   .hero .catch { display: inline-block; margin-top: 10px; background: var(--ink); color: #ffe9a8; font-weight: 800; border-radius: 999px; padding: 6px 18px; }
   .hero .meta { margin-top: 12px; font-weight: 700; }
   .badge { display: inline-block; margin-top: 16px; background: #fff; border: 3px solid var(--ink); border-radius: 16px; padding: 10px 20px; font-weight: 800; box-shadow: 0 4px 0 rgba(59,39,24,.4); }
+  a.badge { color: var(--ink); text-decoration: none; }
+  a.badge.play { background: var(--butter); }
+  a.badge:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(59,39,24,.4); }
+  .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 12px; }
+  .note { margin-top: 12px; font-size: 14px; font-weight: 700; }
   main { max-width: 820px; margin: 0 auto; padding: 24px 12px 10px; }
   .shots { display: flex; gap: 12px; overflow-x: auto; padding: 4px 4px 14px; scroll-snap-type: x mandatory; }
   .shots img { width: 220px; flex: none; border-radius: 18px; border: 3px solid var(--ink); scroll-snap-align: center; background: #fff; }
@@ -53,8 +58,12 @@
   <img class="icon" src="img/icon-256.png" alt="いただきますダンジョンのアイコン">
   <h1>いただきます<br>ダンジョン</h1>
   <div class="catch">倒して、料理して、食べて、強くなる。</div>
-  <div class="meta">iPhone向けローグライト／広告なし・アプリ内課金なし・オフライン</div>
-  <div class="badge">App Store で近日配信</div>
+  <div class="meta">iPhone・iPad向けローグライト／広告なし・アプリ内課金なし・オフライン</div>
+  <div class="go">
+    <a class="badge play" href="play/">体験版をブラウザで遊ぶ（無料）</a>
+    <a class="badge" href="https://apps.apple.com/jp/app/id6823655775?pt=129522584&amp;ct=site&amp;mt=8">App Store で見る</a>
+  </div>
+  <div class="note">体験版は最初の層まで。インストールも登録もいりません。</div>
 </header>
 <main>
   <video class="pv" src="img/pv.mp4" poster="img/pv-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ゲームの紹介動画"></video>
@@ -87,9 +96,10 @@
     <table class="facts">
       <tr><th>タイトル</th><td>いただきますダンジョン</td></tr>
       <tr><th>ジャンル</th><td>魔物を料理して食べるローグライト</td></tr>
-      <tr><th>対応機種</th><td>iPhone（iOS 15 以降・縦画面）</td></tr>
+      <tr><th>対応機種</th><td>iPhone・iPad（iOS 15 以降・縦画面）</td></tr>
       <tr><th>価格</th><td>買い切り 300円（広告なし・アプリ内課金なし）</td></tr>
-      <tr><th>配信</th><td>日本の App Store（日本語）・近日配信</td></tr>
+      <tr><th>配信</th><td><a href="https://apps.apple.com/jp/app/id6823655775?pt=129522584&amp;ct=site&amp;mt=8">App Store</a> で配信中（日本語・英語・繁体字中国語）</td></tr>
+      <tr><th>体験版</th><td><a href="play/">ブラウザで無料</a>（最初の層まで）</td></tr>
       <tr><th>ボリューム</th><td>4つの層とボス4体、魔物図鑑、レシピ75品＋伝説の一皿、5段階の「辛さ」</td></tr>
       <tr><th>開発</th><td>サン楽（日本の個人ゲーム開発者）</td></tr>
       <tr><th>お問い合わせ</th><td><a href="mailto:wakahisamk@gmail.com">wakahisamk@gmail.com</a></td></tr>
@@ -99,6 +109,8 @@
   <section class="sheet">
     <h2>サン楽のほかのゲーム</h2>
     <div class="others">
+      <a href="https://apps.apple.com/jp/app/id6835862222?pt=129522584&amp;ct=site&amp;mt=8"><b>いただきますダンジョン 〜後日譚〜</b>狩りすぎると魔物がへる、続きの冒険。</a>
+      <a href="https://apps.apple.com/jp/app/id6823877640?pt=129522584&amp;ct=site&amp;mt=8"><b>深淵の晩餐</b>倒した魔物を晩餐にする、油彩風のダークファンタジー。</a>
       <a href="https://apps.apple.com/jp/app/id6816935558"><b>電獣</b>言葉を札に書くと霊獣が目覚める、和風3Dサバイバーアクション。</a>
       <a href="https://apps.apple.com/jp/app/id6817256008"><b>電柱コレクション</b>電柱の番号札を撮ると、その電柱の住人「電姫」が現れる。</a>
     </div>
